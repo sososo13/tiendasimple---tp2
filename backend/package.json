@@ -1,0 +1,14 @@
+{
+  "name": "tiendasimple-api",
+  "version": "1.0.0",
+  "description": "Backend de TiendaSimple: devuelve el listado de productos en JSON",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch --env-file-if-exists=.env index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0"
+  }
+}
