@@ -4,12 +4,12 @@ Catálogo de una tienda online ficticia. El frontend (React + Vite + React Route
 
 ## Enlaces
 
-| | URL |
+| | | URL |
 |---|---|
-| Frontend publicado | https://COMPLETAR.netlify.app |
-| Endpoint del backend | https://COMPLETAR.onrender.com/api/productos |
-| Repositorio de GitHub | https://github.com/COMPLETAR/tiendasimple |
-| Tablero Kanban | COMPLETAR |
+| Frontend publicado | https://tiendasimple-sss.netlify.app |
+| Endpoint del backend | https://tiendasimple-api-237w.onrender.com/api/productos |
+| Repositorio de GitHub | https://github.com/sososo13/tiendasimple---tp2 |
+| Tablero Kanban | https://github.com/users/sososo13/projects/1 |
 
 > El backend está en el plan gratuito de Render: si no recibió visitas en los últimos 15 minutos, la primera carga puede tardar alrededor de un minuto.
 
